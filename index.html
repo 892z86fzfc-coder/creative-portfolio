@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121612">
+  <meta name="description" content="Ivan, an independent digital artist and AI-native creative developer working in interactive worlds, procedural film and agent workflows.">
+  <title>Ivan — Worlds in Motion</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="works.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top" aria-label="Ivan"><i aria-hidden="true"></i>IVAN</a>
+    <nav class="navigation" aria-label="Main navigation" data-label="navigation">
+      <a href="#work" data-copy="work">Work</a>
+      <a href="#studio" data-copy="studio">Studio</a>
+    </nav>
+    <div class="languages" role="group" aria-label="Language" data-label="language">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="false">简中</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow hero-role" data-copy="role">Independent digital artist & creative developer</p>
+        <h1 id="hero-title"><span data-copy="heroFirst">Worlds in</span><em data-copy="heroSecond">motion.</em></h1>
+        <p class="hero-lead" data-copy="intro">I build places you can enter, films made from code, and ways for AI agents to work together.</p>
+        <a class="action primary" href="#work" data-copy="viewWork">Explore the work</a>
+      </div>
+      <figure class="hero-art">
+        <a href="#forest" aria-label="Where Time Blooms in the Forest" data-label="forestLink">
+          <img src="assets/forest-tree.jpg" width="1600" height="900" fetchpriority="high" alt="Pink blossoms, golden foliage and snow surround the same tree beside a woodland stream" data-alt="heroAlt">
+        </a>
+        <figcaption><span data-copy="heroCaption">Where Time Blooms in the Forest</span><span data-copy="heroMedium">WebGL artwork</span></figcaption>
+      </figure>
+    </section>
+    <section class="works-section wrap" id="work" aria-labelledby="work-title">
+      <header class="section-heading"><h2 id="work-title" data-copy="selected">Selected work</h2><p class="eyebrow" data-copy="workTypes">Interactive art · Procedural film · Agent systems</p></header>
+      <div id="works" class="works-grid"></div>
+      <noscript><p>This exhibit uses JavaScript to open the project notes, screen studies and language control.</p></noscript>
+    </section>
+    <section class="studio wrap" id="studio" aria-labelledby="studio-title">
+      <div><p class="eyebrow" data-copy="aboutLabel">About the artist</p><h2 id="studio-title" data-copy="aboutName">I’m Ivan.</h2></div>
+      <div class="studio-text">
+        <p data-copy="about">I study Network and New Media and make digital art with code. My projects begin with an image or a question. Could four seasons live in the same forest? Could a city have more than one direction for down?</p>
+        <p data-copy="aboutTools">I use AI tools, including Grok, Grok Bot, Grok Build and Codex, in my wider creative practice. Each project here describes the tools and tests documented for that work.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><span data-copy="footer">Ivan / Independent digital artist</span><a href="#top" data-copy="backTop">Back to top</a></footer>
+  <dialog id="case" aria-labelledby="case-title"><div id="case-content"></div></dialog>
+</body>
+</html>
