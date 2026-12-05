@@ -90,8 +90,9 @@ dialog::backdrop { background: #0a0c0ad9; }
 .case-subtitle { color: var(--muted); margin-top: .35rem; }
 .close, .case-nav button { display: inline-flex; align-items: center; border: 1px solid var(--line); background: transparent; color: var(--muted); padding: .53rem .72rem; min-height: 40px; font-size: .86rem; }
 .close:hover, .case-nav button:hover { color: var(--accent); border-color: #91a17f; }
+.close { flex-shrink: 0; white-space: nowrap; }
 .case-nav { display: flex; flex-wrap: wrap; gap: .45rem; padding-inline: clamp(1.1rem, 3.5vw, 2.3rem); }
-.case-nav [aria-pressed='true'] { background: var(--accent); color: var(--paper); }
+.case-nav button[aria-pressed='true'] { background: var(--accent); color: var(--paper); }
 .case-body { padding: 1.15rem clamp(1.1rem, 3.5vw, 2.3rem) clamp(1.2rem, 3.5vw, 2.4rem); }
 .case-story { font: 400 clamp(1.2rem, 2.8vw, 1.72rem)/1.35 var(--serif); max-width: 40rem; }
 .case-body dl { margin: 1.2rem 0 0; }

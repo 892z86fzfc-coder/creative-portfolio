@@ -12,6 +12,7 @@ const words = {
     footer: 'Ivan / Independent digital artist', backTop: 'Back to top', close: 'Close', overview: 'Project notes',
     images: 'Scene study', film: 'Film', lab: 'Workflow demo', tech: 'Built with', process: 'AI-assisted process', evidence: 'Implemented and tested', next: 'Next to test',
     choose: 'Select a view', mediaLabel: 'Project film',
+    workDetails: 'Artist and date', tags: 'Themes',
     simulation: 'This is an interactive model of the approval workflow. It runs in your browser with a sample task.',
     task: 'Sample task · Review a camera change', flowTitle: 'Human-approved handoff',
     steps: ['Request', 'Approval', 'Dispatch', 'Review'], states: [
@@ -35,6 +36,7 @@ const words = {
     footer: 'Ivan / 独立数字艺术家', backTop: '回到顶部', close: '关闭', overview: '项目说明',
     images: '场景赏析', film: '影片', lab: '流程演示', tech: '技术实现', process: 'AI 辅助过程', evidence: '已实现与验证', next: '后续验证',
     choose: '选择画面', mediaLabel: '作品影片',
+    workDetails: '创作者与日期', tags: '主题',
     simulation: '这是审批工作流的交互示意。示例任务只在浏览器内运行。',
     task: '示例任务 · 复核一处镜头修改', flowTitle: '人工审批交接',
     steps: ['登记', '审批', '分派', '验收'], states: [
@@ -96,6 +98,37 @@ const works = [
       tech: '用 Blender 和 Python 建立可编辑的网格及动画，经 Objective-C++ 和 Metal 离屏渲染，再由 FFmpeg 编码成片与合成声轨。',
       process: 'Codex 辅助程序化场景、渲染流程和关键帧检查的实现与迭代。归档包含可编辑 Blender 场景与本机渲染的影片。',
       evidence: '成片为 20 秒、1080p、24 fps。网页内是保留完整剪辑与声音的网络转码版，分镜赏析收录原片四个时刻。',
+    },
+  },
+  {
+    id: 'dunhuang', cover: 'dunhuang/feitian.jpg', video: 'dunhuang/excerpt.mp4', initialView: 'film',
+    frames: [
+      ['dunhuang/feitian.jpg', 'Three celestial dancers circle a golden halo', '三位飞天沿金色光轮回旋'],
+      ['dunhuang/desert.jpg', 'A caravan crosses the dunes below the setting sun', '夕阳下的驼队越过沙脊'],
+      ['dunhuang/brush.jpg', 'A painter traces the rim of a lotus petal', '画师勾勒莲瓣的金边'],
+      ['dunhuang/deer.jpg', 'The Nine-Colored Deer crosses a lake between blue-green mountains', '九色鹿踏水穿过青绿山间'],
+      ['dunhuang/ceiling.jpg', 'Lotus rings unfold across the painted cave ceiling', '莲瓣与环形纹样在石窟藻井中展开'],
+      ['dunhuang/mural.jpg', 'Morning light falls across the still mural', '晨光落在静止的壁画上'],
+    ],
+    en: {
+      title: 'DUNHUANG', subtitle: 'A Dream Across a Thousand Years', type: 'Animated short film',
+      summary: 'A ray of evening light enters a cave. Where it touches a lotus petal, a thousand-year-old painting begins to move.', action: 'Watch the excerpt',
+      story: 'In the last light of day, a painter’s brush traces the rim of a lotus petal. The gold line runs from a pipa string to a dancer’s sash, then breaks into rings beneath the hooves of the Nine-Colored Deer. Those rings open across the cave ceiling. By morning the dancers are still, and the brushstroke is back where it began.',
+      workDetails: 'Ivan · December 5, 2026', tags: 'Dunhuang mural art · Mineral pigments · 2.5D animation',
+      tech: 'Objective-C++ and Metal bring layered paintings to life with deformable figures, a four-leg walk cycle and rotating radial patterns. Python synthesizes the original score, Return of Light, and the sound effects. FFmpeg encodes the film.',
+      process: 'OpenAI ImageGen provided the original painted layers. Codex assisted with shot design, animation, compositing, sound synthesis and render checks.',
+      evidence: 'The original runs 60 seconds in six acts at 30 fps. The exhibit presents a 33.5-second excerpt with original sound and six frames from the finished film.',
+      filmLabel: 'Film excerpt',
+    },
+    zh: {
+      title: '一梦敦煌', subtitle: '壁上千年', type: '动画短片',
+      summary: '夕阳照进石窟。光落在一瓣莲花上，千年前的壁画开始苏醒。', action: '观看影片节选',
+      story: '最后一束夕照里，画师描亮了一瓣莲花的边缘。那道金线随琵琶弦颤动，沿飞天的衣带回旋，又在九色鹿蹄下散作涟漪。水纹升向窟顶，层层打开。晨光到来时，飞天归于静止，那道笔痕仍在原处。',
+      workDetails: 'Ivan · 2026 年 12 月 5 日', tags: '敦煌壁画 · 矿物重彩 · 2.5D 动画',
+      tech: '以 Objective-C++ 和 Metal 逐帧合成画层，驱动人物变形、四足步态与环形纹样。用 Python 合成原创配乐《返照》及音效，由 FFmpeg 编码。',
+      process: 'OpenAI ImageGen 用于生成原画画层。Codex 辅助镜头设计、角色动画、画面合成、声音合成与渲染验收。',
+      evidence: '原作分为六幕，长 60 秒，每秒 30 帧。展馆收录 33.5 秒有声节选和六张成片实景。',
+      filmLabel: '影片节选',
     },
   },
   {

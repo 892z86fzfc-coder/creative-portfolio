@@ -53,7 +53,10 @@ function renderCase() {
   if (work.frames) views.push('images');
   if (work.video) views.push('film');
   if (!work.frames) views.push('lab');
-  const tabs = views.map((key) => `<button type="button" data-view="${key}" aria-pressed="${activeView === key}">${ui[key]}</button>`).join('');
+  const tabs = views.map((key) => {
+    const label = key === 'film' ? copy.filmLabel || ui.film : ui[key];
+    return `<button type="button" data-view="${key}" aria-pressed="${activeView === key}">${label}</button>`;
+  }).join('');
   caseContent.innerHTML = `
     <header class="case-head">
       <div><p class="eyebrow">${copy.type}</p><h2 id="case-title">${copy.title}</h2>${copy.subtitle ? `<p class="case-subtitle">${copy.subtitle}</p>` : ''}</div>
@@ -72,7 +75,7 @@ function renderView() {
   for (const button of caseContent.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed', button.dataset.view === activeView);
   switch (activeView) {
     case 'overview': {
-      const sections = ['tech', 'process', 'evidence', 'next'].filter((key) => copy[key]);
+      const sections = ['workDetails', 'tags', 'tech', 'process', 'evidence', 'next'].filter((key) => copy[key]);
       body.innerHTML = `<p class="case-story">${copy.story}</p><dl>${sections.map((key) => `<div><dt>${ui[key]}</dt><dd>${copy[key]}</dd></div>`).join('')}</dl>`;
       break;
     }
@@ -84,7 +87,7 @@ function renderView() {
       break;
     }
     case 'film':
-      body.innerHTML = `<video aria-label="${ui.mediaLabel}" class="film" controls playsinline preload="metadata" poster="assets/${work.cover}" src="assets/${work.video}"></video>`;
+      body.innerHTML = `<video aria-label="${copy.filmLabel || ui.mediaLabel}" class="film" controls playsinline preload="metadata" poster="assets/${work.cover}" src="assets/${work.video}"></video>`;
       break;
     case 'lab': {
       const actions = ['approve', 'dispatch', 'reviewResult', 'reset'];
@@ -98,7 +101,7 @@ worksList.addEventListener('click', (event) => {
   const trigger = event.target.closest('[data-open]');
   if (!trigger) return;
   activeWork = works.find((work) => work.id === trigger.dataset.open);
-  activeView = activeWork.id === 'ink' ? 'film' : activeWork.frames ? 'images' : 'lab';
+  activeView = activeWork.initialView || (activeWork.id === 'ink' ? 'film' : activeWork.frames ? 'images' : 'lab');
   scene = 0;
   stage = 0;
   returnFocus = trigger;
