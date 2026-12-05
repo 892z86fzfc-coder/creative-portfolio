@@ -211,4 +211,96 @@ const works = [
       evidence: '原片为 60 秒、3840 × 2160、30 FPS。展陈选取原片七帧和一段短预览，保留管弦乐、无词男声吟唱与环境音。地图数据 © <a href="https://github.com/AWMC/geodata/tree/master/Cultural-Data/political_shading/roman_empire_ce_117_extent">古代世界制图中心</a>，基于《巴灵顿地图集》与 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者，采用 <a href="https://opendatacommons.org/licenses/odbl/1.0/">ODbL 1.0</a>。海岸线来自 Natural Earth，地形来自 <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a>。管弦采样来自 VSCO 2 Community Edition（CC0）。',
     },
   },
+  {
+    id: 'four-seasons-letters', cover: 'letters-spring.webp', video: 'letters-preview.mp4',
+    frames: [
+      ['letters-spring.webp','Spring · Blossoms by the lake','春｜花落湖畔'],
+      ['letters-summer.webp','Summer · Hydrangeas in afternoon light','夏｜绣球与午后的光'],
+      ['letters-autumn.webp','Autumn · The red mailbox at sunset','秋｜斜阳里的红信箱'],
+      ['letters-winter.webp','Winter · Lamplight on the snow','冬｜雪中窗灯'],
+      ['letters-transition.webp','In between · Autumn gives way to snow','流转｜从秋色到初雪'],
+      ['letters-letter.webp','The winter letter unfolds','拆信｜冬日来信'],
+    ],
+    en: {
+      title: 'Love Letters to the Four Seasons', subtitle: 'Ivan · December 5, 2026',
+      type: 'Nature & Life · Interactive web artwork',
+      summary: 'A lakeside garden changes with the seasons. Four letters are waiting in its red mailbox.',
+      action: 'View the exhibit',
+      story: 'A house, a tree and a red mailbox hold their places beside a lake. In spring, a fallen petal finds its way into a blank letter. It slips out of the paper again in autumn. By winter, a lamp is waiting in the window and a second cup of tea is cooling. Four letters give the visitor a reason to return to the same spot and notice what a year has changed.',
+      tech: 'HTML, CSS and JavaScript, with WebGL and GLSL for light and seasonal transitions, Canvas for the moving details, and Web Audio for synthesized ambience. A Canvas 2D fallback supports a simpler rendering mode.',
+      process: 'Ivan set the brief, supplied the reference palette and defined the four-season letter structure. Codex assisted with composition, writing, browser implementation and testing. Built-in ImageGen helped make the eight seasonal paintings, title lettering and pressed-plant plates.',
+      evidence: 'Six frames and a 13-second silent preview were captured from the running work. Desktop Chrome checks covered offline playback, turning the seasons, reading the letters, sound controls and postcard export.',
+    },
+    zh: {
+      title: '寄给四季的情书', subtitle: 'Ivan · 2026 年 12 月 5 日',
+      type: '自然与生命馆 · 交互网页艺术',
+      summary: '湖畔庭院随四季变化，红信箱里等着四封写给时间的信。',
+      action: '打开作品展陈',
+      story: '湖边的小屋、树和红信箱始终在原处。春天，一片花瓣落在空白的信纸上。入秋晒信时，它又从纸里滑出来。冬天，窗灯亮着，第二杯茶已经放凉了一些。四封信让观众一次次回到同一处庭院，留意这一年究竟改变了什么。',
+      tech: 'HTML、CSS、JavaScript。WebGL 与 GLSL 绘制光线和季节转场，Canvas 绘制枝叶与天气，Web Audio 合成环境声。提供 Canvas 2D 简化模式。',
+      process: 'Ivan 提供创意简报与参考色板，确定四季书信结构。Codex 协助构图、文案、网页实现与测试。内置 ImageGen 辅助制作八张横竖幅季节画稿、手写题字和植物标本。',
+      evidence: '展陈选取原作运行时的六幅画面与一段 13 秒静音短片。桌面 Chrome 验证了离线运行、换季、拆信、声音开关和明信片导出。',
+    },
+  },
+  {
+    "id": "between-pages",
+    "cover": "between-pages/cover.webp",
+    "video": "between-pages/page-turn.mp4",
+    "frames": [
+      [
+        "between-pages/spring.webp",
+        "Spring · Cherry blossoms, a stream and a garden bridge",
+        "春 · 樱花、溪流与花园小桥"
+      ],
+      [
+        "between-pages/summer.webp",
+        "Summer · Paper waves below the lighthouse",
+        "夏 · 灯塔下的层层纸浪"
+      ],
+      [
+        "between-pages/autumn.webp",
+        "Autumn · Golden leaves around the woodland cottage",
+        "秋 · 金色落叶围绕林间小屋"
+      ],
+      [
+        "between-pages/winter.webp",
+        "Winter · A village and a frozen lake beneath snowy peaks",
+        "冬 · 雪峰下的村镇与冰湖"
+      ],
+      [
+        "between-pages/turn.webp",
+        "Between chapters · A sheet curves around the spine",
+        "季节之间 · 纸页绕着书脊弯起"
+      ],
+      [
+        "between-pages/cover.webp",
+        "The closed book with gold lettering and botanical ornaments",
+        "合起的书，封面有金字与植物纹饰"
+      ]
+    ],
+    "en": {
+      "title": "365 Days Between the Pages",
+      "type": "Cosmos & Time · Interactive 3D artwork",
+      "summary": "Four seasons unfold inside a floating pop-up book. Each turn gives one landscape time to fold away and the next room to rise.",
+      "action": "View the paper worlds",
+      "story": "Cherry blossoms rise over a narrow stream. A turn of the page brings in waves and a lighthouse. An amber wood and a snowbound village follow. Each landscape folds toward the spine before the paper curls over. The book gives each season a brief interval to disappear and leaves the next one waiting inside.",
+      "tech": "JavaScript and Three.js 0.180, with WebGL 2 and GLSL for lighting and paper shading, Canvas 2D for compatibility, and Web Audio for synthesized seasonal ambience. The page bend and folding hinges are driven by procedural geometry.",
+      "process": "Ivan conceived the work and directed its chapter structure, palettes and page-turn choreography. ChatGPT assisted with the original scene implementation, animation, sound synthesis and early browser testing. Codex verified the archived work and prepared the exhibition captures and entry.",
+      "evidence": "The scene study and silent page-turn clip were captured from the running original on Apple M4 hardware. The clip follows the spring-to-summer turn.",
+      "workDetails": "Ivan · 5 December 2026",
+      "tags": "Digital papercraft, seasonal cycles, miniature landscapes."
+    },
+    "zh": {
+      "title": "一年，被折进一本书里",
+      "type": "宇宙与时间馆 · 交互式三维艺术",
+      "summary": "四季在一本悬浮的立体书里展开。每次翻页，前一片景色缓缓折起，下一片景色从纸上升起。",
+      "action": "观看纸雕四季",
+      "story": "樱花先在窄窄的溪流边展开。翻一页，纸浪和灯塔随海风升起。再往后，是琥珀色的树林和雪中的小镇。每个季节先朝书脊折拢，纸页才缓缓弯起。在这一小段空白里，刚刚退场的风景还留在记忆中，下一季仍藏在纸里。",
+      "tech": "JavaScript 与 Three.js 0.180。WebGL 2 和 GLSL 负责光影及纸面着色，Canvas 2D 提供兼容渲染，Web Audio 合成四季环境声。书页曲面与折叠铰链由程序化几何驱动。",
+      "process": "Ivan 提出作品构想，确定章节、色板与翻页编排。ChatGPT 协助实现原作场景、动画和声音合成，并参与早期浏览器测试。Codex 复核归档原作、采集实景并制作展品条目。",
+      "evidence": "画廊与无声翻页短片均在 Apple M4 上运行原作时采集。短片记录从春到夏的一次翻页。",
+      "workDetails": "Ivan · 2026 年 12 月 5 日",
+      "tags": "数字纸艺、四季循环、微缩景观。"
+    }
+  },
 ];

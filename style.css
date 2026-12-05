@@ -133,3 +133,8 @@ dialog::backdrop { background: #0a0c0ad9; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+@media (max-width: 600px) {
+  #case[data-work='between-pages'] .case-head h2 { text-wrap: balance; }
+  #case[data-work='between-pages'] .close { flex-shrink: 0; white-space: nowrap; }
+}

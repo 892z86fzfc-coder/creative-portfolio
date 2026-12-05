@@ -47,6 +47,7 @@ function setLanguage(next, remember = true) {
 
 function renderCase() {
   const work = activeWork;
+  dialog.dataset.work = work.id;
   const copy = work[language];
   const ui = words[language];
   const views = ['overview'];
